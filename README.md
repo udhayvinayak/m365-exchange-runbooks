@@ -30,7 +30,7 @@ These guides reflect practical day-to-day enterprise operations, ITIL-aligned in
 
 ## Author
 
-**G D Udhayvinayak** — Microsoft 365 Lead | Cloud & Infrastructure Operations | Azure Certified (AZ-104) | ITIL Certified | Preparing for **SC-300**
+**Udhayvinayak G D** — Microsoft 365 Lead | Cloud & Infrastructure Operations | Azure Certified (AZ-104) | ITIL Certified | Preparing for **SC-300**
 
 ## License
 
